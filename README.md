@@ -18,4 +18,11 @@ Cyber Security undergraduate with hands-on experience in Python and Java. Intere
 ---
 [![](https://visitcount.itsvg.in/api?id=ashriseX&icon=0&color=0)](https://visitcount.itsvg.in)
 
+## 🔥 GitHub Streak
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=ashriseX&theme=dark)](https://git.io/streak-stats)
+https://streak-stats.demolab.com?user=ashrise&theme=tokyonight
+
+
+
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
