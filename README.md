@@ -4,6 +4,7 @@ Cyber Security undergraduate who likes breaking things to understand how to secu
 
 ## Projects
 
+- **[CipherShare](https://github.com/ashriseX/CipherShare)**: file encryption for sharing over WhatsApp. Hybrid post-quantum encryption (X25519 + ML-KEM-768 + AES-256-GCM), sender signatures and a safety scan of received files. Python with a local browser interface.
 - **[NetPath_AI](https://github.com/ashriseX/NetPath_AI)**: a joint semester project for network security risk assessment. Machine learning models, a Neo4j knowledge graph, classical search and a Gradio interface, in one Jupyter notebook.
 - **[RoomRevamp-AI](https://github.com/ashriseX/RoomRevamp-AI)**: a full-stack room makeover app. Upload a room photo, browse a furniture library and save projects. React and Tailwind front end; Node.js, Express and MongoDB back end.
 - **[C-for-DSA](https://github.com/ashriseX/C-for-DSA)**: C++ data structures and algorithms practice, including a network packet analyzer prototype.
